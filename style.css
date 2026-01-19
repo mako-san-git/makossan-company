@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #fff;
+}
+
+nav > ul {
+    display: flex;
+    gap: 30px;
+}
+
+li {
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: blue;
+}
+
+.main-visual {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    /* background-color: #f4f4f4; */
+    background-image: linear-gradient(rgba(0,0,0,0.5)),url(bgimg.jpg);
+
+    background-size: cover;
+    letter-spacing: 3px;
+    color: white;
+}
+
+.services {
+    text-align: center;
+    padding: 50px 5%;
+}
+
+.services h2 {
+    margin-bottom: 50px;
+    font-size: 30px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 10px;
+}
+
+.service-item {
+    width: 45%;
+    border: 1px solid #ddd;
+    padding: 20px;
+}
+
+.overview {
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+    /* letter-spacing: 2px; */
+}
+
+.overview  table {
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+.overview td:first-child {
+    background-color: #f9f9f9;
+    font-weight: bold;
+    width: 30%;
+}
+
+table {
+    width: 80%;
+    max-width: 800px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+footer  {
+    text-align: center;
+}
+
+/* お問い合わせフォーム */
+
+.contact-form {
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.form-items {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-items input, .form-items textarea {
+    padding: 10px;
+    /* border: ; */
+    border: 1px solid #333;
+}
+
+.form-items button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .service-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .service-item {
+        width: 45%;
+        width: 100%;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .main-visual h1 {
+        font-size: 24px;
+    }
+}
